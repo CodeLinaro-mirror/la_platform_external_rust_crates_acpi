@@ -16,5 +16,6 @@ MODULE_RUSTFLAGS += \
 MODULE_LIBRARY_DEPS := \
 	external/rust/crates/bit_field \
 	external/rust/crates/log \
+	trusty/user/base/lib/liballoc-rust \
 
 include make/library.mk
